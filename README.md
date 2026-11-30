@@ -2,6 +2,14 @@
 
 A multilingual, voice-first business assistant for Indian small shop owners.
 
+## Run with Docker (one command)
+
+```bash
+docker compose up --build
+```
+
+Then open [http://localhost:3000](http://localhost:3000).
+
 ## Run locally
 
 ```bash
